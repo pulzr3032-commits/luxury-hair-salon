@@ -1,0 +1,81 @@
+{
+  "brandName": "Velvet Strand Salon",
+  "primaryColor": "#8B7355",
+  "heroHeadline": "Where Artistry Meets Your Signature Style",
+  "subHeadline": "A sanctuary of bespoke hair design for Chicago's discerning clientele—because your hair should reflect the masterpiece you are.",
+  "ctaText": "Secure Your Private Consultation",
+  "about": {
+    "title": "The Velvet Strand Philosophy",
+    "story": "Founded in Chicago's Gold Coast by Master Stylist Elena Vance, Velvet Strand was born from a belief that luxury hair care is an intimate, transformative art. We reject the conveyor-belt salon experience. Instead, our loft-style atelier offers private sessions, curated music, and French-press coffee, creating a space where time slows and every detail is intentional.",
+    "mission": "To elevate hair beyond a service into a personalized legacy—crafting looks that don't just follow trends, but define them for each individual."
+  },
+  "services": [
+    {
+      "title": "Signature Bespoke Coloring",
+      "description": "Our proprietary 'Veil Technique'—a multi-dimensional hand-painted method that creates seamless, sun-kissed dimension with unparalleled depth and movement. Includes a private color consultation and custom shade formulation."
+    },
+    {
+      "title": "Architectural Precision Cutting",
+      "description": "More than a trim. Our stylists are trained in geometric and organic cutting methods to build shape, volume, and movement that grows out beautifully. Each cut is mapped to your bone structure and lifestyle."
+    },
+    {
+      "title": "The Restorative Ritual",
+      "description": "A 90-minute treatment journey featuring our in-house line of keratin-infused elixirs and scalp therapies. Designed to repair, illuminate, and fortify hair health from within, using biomimetic peptides and rare botanical oils."
+    },
+    {
+      "title": "Bridal & Event Artistry",
+      "description": "A comprehensive experience for milestone events. Includes a pre-event trial, day-of styling for you and your party, and the creation of a heirloom-worthy hairpiece or veil if desired."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Simone R.",
+      "text": "After years of damaging blonde, Elena gave me color that looks like it grew from my scalp. It's not just hair—it's a masterpiece. I've never felt more authentically me.",
+      "role": "Gallery Director, West Loop"
+    },
+    {
+      "name": "David L.",
+      "text": "As someone who values discretion and quality, Velvet Strand is unparalleled. The private suite, the attention to detail, the fact they remember how I take my coffee... it's the only place I trust.",
+      "role": "Fintech Executive"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I book a consultation?",
+      "answer": "All new clients begin with a complimentary 30-minute private consultation. This allows us to understand your vision, assess your hair's history, and craft a proposal. Bookings are exclusively managed through our client relations team via phone or our website—we do not use third-party apps."
+    },
+    {
+      "question": "What is your pricing structure?",
+      "answer": "We operate on a service-based pricing model, tailored to each client's needs following the consultation. As a bespoke atelier, we do not publish a standard menu—investment reflects the time, exclusivity of products, and level of artistry required for your personalized experience."
+    },
+    {
+      "question": "Do you offer extensions or specialized treatments for thinning hair?",
+      "answer": "Yes. We specialize in seamless, hand-tied weft extensions and custom toppers that are undetectable. Our Restorative Ritual is also designed to improve scalp health and hair density. These services require an in-depth consultation to ensure perfect match and application."
+    }
+  ],
+  "contact": {
+    "email": "atelier@velvetstrand.com",
+    "phone": "(312) 555-0198",
+    "address": "43 East Oak Street, Suite 5A, Chicago, IL 60611"
+  },
+  "seo": {
+    "title": "Velvet Strand Salon | Bespoke Hair Artistry in Chicago's Gold Coast",
+    "description": "A luxury hair atelier in Chicago offering private, bespoke coloring, precision cutting, and restorative treatments. Where master stylists create signature looks for discerning clients."
+  },
+  "style": {
+    "layout": "Asymmetrical minimalist grid with generous negative space. Emphasis on large, immersive visuals on the left, with elegant, serif typography anchored on the right. Mobile experience uses a vertical scroll narrative.",
+    "design approach": "Warm, tactile minimalism. Think raw oak, brushed brass, and linen textures against a muted stone palette. Motion is subtle—slow fades and parallax scrolling for depth. The interface feels like a high-end art gallery catalog."
+  },
+  "imagery": {
+    "image style": "Cinematic, textural close-ups. Focus on the artistry of the process—hands mixing color, the fall of a single strand, the texture of finished hair in natural light. Models are diverse but photographed in an intimate, portrait-style, avoiding clichéd 'salon smiles'. Moody, natural lighting with a warm, filmic grain."
+  },
+  "images": {
+    "hero": "https://picsum.photos/seed/VelvetStrandSalon/800/600",
+    "services": [
+      "https://picsum.photos/seed/VelvetStrandSalon0/800/600",
+      "https://picsum.photos/seed/VelvetStrandSalon1/800/600",
+      "https://picsum.photos/seed/VelvetStrandSalon2/800/600",
+      "https://picsum.photos/seed/VelvetStrandSalon3/800/600"
+    ]
+  }
+}
